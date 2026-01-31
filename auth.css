@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+/* MAIN CARD */
+.auth-container {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 90vh;          /* ✅ allow growth */
+  margin: 40px auto;
+  display: flex;
+  background: #fff;
+  border-radius: 22px;
+  overflow: visible;         /* ✅ allow scroll */
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+/* LEFT FORM */
+.auth-form {
+  width: 50%;
+  padding: 60px 70px;
+  overflow-y: auto;          /* ✅ KEY FIX */
+}
+
+.auth-form h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+.auth-form input,
+.auth-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.auth-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.auth-form input:focus,
+.auth-form textarea:focus {
+  outline: none;
+  border-color: #3f5d2a;
+}
+
+/* BUTTON */
+.auth-form button {
+  width: 100%;
+  padding: 14px;
+  background: #3f5d2a;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.auth-form button:hover {
+  background: #2f4a1f;
+}
+
+/* RIGHT IMAGE */
+.auth-media {
+  width: 50%;
+}
+
+.auth-media img,
+.auth-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .auth-container {
+    flex-direction: column;
+  }
+
+  .auth-form,
+  .auth-media {
+    width: 100%;
+  }
+
+  .auth-media {
+    height: 280px;
+  }
+}
